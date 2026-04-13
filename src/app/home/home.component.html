@@ -1,0 +1,38 @@
+<div class="search-box">
+  <input 
+    type="text" 
+    placeholder="Search food..." 
+    [(ngModel)]="searchTerm"
+  >
+  <button (click)="search()">Search</button>
+</div>
+
+<div class="tags">
+  <button 
+    *ngFor="let tag of tags"
+    (click)="filterByTag(tag.name)"
+    [class.active]="tag.name === selectedTag">
+    
+    {{tag.name}} ({{tag.count}})
+    
+  </button>
+</div>
+
+<div class="container">
+  <div class="food-card" *ngFor="let food of foods">
+
+    <img 
+      [src]="food.imageUrl" 
+      [routerLink]="['/food', food.id]" 
+      alt="{{food.name}}"
+    >
+
+    <div class="details">
+      <h3>{{food.name}}</h3>
+      <p>₹{{food.price}}</p>
+
+      <button (click)="addToCart(food)">Add to Cart</button>
+    </div>
+
+  </div>
+</div>

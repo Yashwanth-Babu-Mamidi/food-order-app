@@ -1,0 +1,20 @@
+<h2>Your Cart</h2>
+
+<div *ngFor="let item of cart.items" class="cart-item">
+  <img [src]="item.food.imageUrl" width="80">
+
+  <div>
+    <h3>{{item.food.name}}</h3>
+    <p>₹{{item.food.price}}</p>
+
+    <button (click)="decrease(item.food.id)">-</button>
+    <span>{{item.quantity}}</span>
+    <button (click)="increase(item.food.id)">+</button>
+
+    <br><br>
+
+    <button (click)="remove(item.food.id)">Remove</button>
+  </div>
+</div>
+
+<h2>Total: ₹{{cart.totalPrice}}</h2>

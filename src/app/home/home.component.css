@@ -1,0 +1,82 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card */
+.food-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+}
+
+/* Image FIX (IMPORTANT 🔥) */
+.food-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Details */
+.details {
+  padding: 10px;
+  text-align: center;
+}
+
+button {
+  background-color: #ff6b6b;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff4c4c;
+}
+
+.search-box {
+  text-align: center;
+  margin: 20px;
+}
+
+.search-box input {
+  padding: 8px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+.tags {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.tags button {
+  margin: 5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tags button:hover {
+  background: #ff6b6b;
+  color: white;
+}
+
+.tags button.active {
+  background: #ff6b6b;
+  color: white;
+}
